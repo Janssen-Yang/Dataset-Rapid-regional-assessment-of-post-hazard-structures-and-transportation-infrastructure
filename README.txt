@@ -20,5 +20,5 @@ pre: Pre-disaster images.
 
 road: Passable road areas.
 
-
 road_buffer: Road buffer zones from GIS data.
+
